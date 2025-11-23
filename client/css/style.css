@@ -1,0 +1,111 @@
+*{
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body{
+    margin: 0;
+    background: #ffffff;
+}
+
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card{
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 24px, 32px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 10px 30px rgba(red, green, blue, alpha);
+}
+
+.title{
+    margin: 0;
+    text-align: center;
+    font-size: 24px;
+}
+
+.subtitle{
+    margin-top: 8px;
+    margin-bottom: 24px;
+    text-align: center;
+    color: #555;
+    font-size: 14px;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.label{
+    font-size: 14px;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.input{
+    padding: 8px, 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.input:focus{
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow:  0 0 0 1px rgba(red, green, blue, alpha);
+}
+
+.button{
+    margin-top: 8px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+    background-color: #4f46e5;
+    color: white;
+    cursor: pointer;
+}
+
+.button:hover{
+    opacity: 0.95;
+}
+
+.message{
+    margin-top: 16px;
+    text-align: center;
+    font-size: 14px;
+    color: #4f46e5;
+    min-height: 18px;
+}
+
+.switch_text{
+    margin-top: 12px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.linked_button{
+    border: none;
+    background: transparent;
+    color: #4f46e5;
+    cursor: pointer;
+    text-decoration: underline;
+    padding: 0%;
+    font-size: 13px;
+}
+
+.hidden {
+  display: none !important;
+}
+

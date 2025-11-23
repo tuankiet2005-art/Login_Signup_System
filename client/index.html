@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC.com</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/script.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <h1 class="title">System</h1>
+            <p class="subtitle" id="subtitle">Login to continue</p>
+
+
+            <form id="auth" class="form">
+
+                <label class="label register-only hidden">
+                    Full name
+                    <input type="text" id="full_name" class="input" placeholder="Your full name" required>
+                </label>
+
+                <label class="label register-only hidden">
+                    Phone number
+                    <input type="tel" id="phone" class="input" placeholder="0123456789" required>
+                </label>
+
+                <label class="label">
+                    Email
+                    <input type="email" id="email" class="input" placeholder="youremail@example.com" required>
+                </label>
+
+                <label class="label">
+                    Password
+                    <input type="password" id="password" class="input" placeholder="***********" required>
+                </label>
+
+                <button type="submit" class="button" id="button_submit">
+                    login
+                </button>
+            </form>
+
+            <p class="message" id="message"></p>
+
+            <P class="switch_text">
+                <span id="switch_label">Do not have account yet?</span>
+                <button id="switch_signup" class="linked_button" type="button">
+                    Sign up now
+                </button>
+            </P>
+
+        </div>
+
+    </div>
+</body>
+
+</html>
