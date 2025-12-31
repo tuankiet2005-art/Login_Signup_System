@@ -15,6 +15,8 @@ const switchLabel = document.getElementById("switch_label");
 
 const registerFields = document.querySelectorAll(".register-only");
 
+// JWT: json web token
+
 switchSignUp.addEventListener("click", () => {
   if (mode === "login") {
     // CHUYỂN SANG REGISTER
